@@ -226,6 +226,7 @@ This repository contains the resources for [*Test-time Compute: from System-1 Th
 * **O1 Replication Journey: A Strategic Progress Report -- Part 1** [arxiv 2024.10] [paper](https://arxiv.org/pdf/2410.18982) [code](https://github.com/GAIR-NLP/O1-Journey)
 * **Marco-o1: Towards Open Reasoning Models for Open-Ended Solutions** [arxiv 2024.11] [paper](https://arxiv.org/pdf/2411.14405) [code](https://github.com/AIDC-AI/Marco-o1)
 * **o1-Coder: an o1 Replication for Coding** [arxiv 2024.12] [paper](https://arxiv.org/pdf/2412.00154) [code](https://github.com/ADaM-BJTU/o1-coder)
+* **Uncertainty-Aware Budget Allocation for Efficient LLM Tree Search** [arxiv 2026.10] [paper](https://arxiv.org/pdf/2610.22858)
 
 
 ##  Future Directions
@@ -240,6 +241,7 @@ This repository contains the resources for [*Test-time Compute: from System-1 Th
 * **Weak-to-Strong Generalization: Eliciting Strong Capabilities With Weak Supervision** [arxiv 2023.12] [paper](https://arxiv.org/pdf/2312.09390)
 * **MAF: Multi-Aspect Feedback for Improving Reasoning in Large Language Models** [EMNLP 2023] [paper](https://aclanthology.org/2023.emnlp-main.407.pdf) [code](https://github.com/deepakn97/MAF/tree/main)
 * **Training language models to follow instructions with human feedback** [arxiv 2022.3] [paper](https://arxiv.org/pdf/2203.02155)
+* **EntroPIC: Towards Stable Long-Term Training of LLMs via Entropy Stabilization with Proportional-Integral Control** [arxiv 2025.11] [paper](https://arxiv.org/pdf/2511.15248)
 ### Multimodal Reasoning
 * **Test-Time Adaptation with CLIP Reward for Zero-Shot Generalization in Vision-Language Models** [ICLR 2024] [paper](https://arxiv.org/pdf/2305.18010) [code](https://github.com/lil-lab/bandit-qa)
 * **Multimodal Chain-of-Thought Reasoning in Language Models** [TMLR 2024] [paper](https://arxiv.org/pdf/2302.00923) [code](https://github.com/amazon-science/mm-cot)
